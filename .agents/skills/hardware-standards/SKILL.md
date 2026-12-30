@@ -13,6 +13,7 @@ Before creating or editing any mounting holes, heatset insert pockets, fasteners
 
 ## Rules
 
-- **Heatset insert pockets:** Size the pocket hole diameter to **`OD − 0.5 mm`** so the insert melts into the plastic for a strong knurl bite. Make the insert pocket `~0.8–1.0 mm` deeper than the insert height for melt/ooze relief, and add a clearance bore deeper than that so longer bolts never bottom out inside the plastic.
+- **Heatset insert pockets:** Add a **starter counterbore** at the entry face sized to the **full measured `OD × 0.5 mm` deep** to help align the insert during installation. Size the main pocket hole diameter to **`OD − 0.5 mm`** so the insert melts into the plastic for a strong knurl bite. Make the insert pocket `~0.8–1.0 mm` deeper than the insert height for melt/ooze relief, and add a clearance bore deeper than that so longer bolts never bottom out inside the plastic.
 - **Hardware selection:** Prefer existing inventory listed in `hardware.md` first, though other hardware sizes are always permitted. If unsure which size to use, present options (mixing existing inventory and/or new hardware as appropriate) and justify any recommendation that requires new hardware.
+- **Parametric features:** Where possible, define all hardware dimensions in Fusion User Parameters (`design.userParameters`) and derive related dimensions via expressions (e.g. `m3_insert_pocket_dia = m3_insert_od - 0.5 mm`, `insert_starter_depth = 0.5 mm`, pocket depths from insert height + ooze relief) instead of hard-coding numbers.
 - **Missing measurements:** Do not guess `TBD` dimensions in `hardware.md` — flag them and ask the user to measure with calipers.

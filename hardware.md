@@ -11,7 +11,7 @@
 | **M4** | `5.9 mm` | `TBD` | **`5.4 mm`** | `TBD` | `TBD` | OD measured; length TBD |
 | **M5** | `7.0 mm` | `4.0 mm` | **`6.5 mm`** | **`5.0 mm`** | `5.4 mm` clearance to `10.0 mm` total | Verified (`BadgerCatapult`) |
 
-> **Pocket rule:** Size the pocket hole diameter to **`OD − 0.5 mm`** so the insert melts into the plastic for a strong knurl bite. Make the insert pocket `~0.8–1.0 mm` deeper than the insert height for melt/ooze relief, and add a clearance bore deeper than that so longer bolts never bottom out inside the plastic.
+> **Pocket rule:** Add a **starter counterbore** at the entry face sized to the **full measured `OD × 0.5 mm` deep** to help position the insert during installation. Size the main pocket hole diameter to **`OD − 0.5 mm`** so the insert melts into the plastic for a strong knurl bite. Make the insert pocket `~0.8–1.0 mm` deeper than the insert height for melt/ooze relief, and add a clearance bore deeper than that so longer bolts never bottom out inside the plastic.
 
 ## Standard Fasteners & Clearances
 
