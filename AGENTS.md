@@ -4,7 +4,7 @@ This workspace holds shared hardware standards and design conventions for 3D-pri
 
 ## Always Use Hardware Standards
 
-Before creating or editing holes, pockets, heatset inserts, fasteners, bearings, or servo mounts in Fusion 360, read `.agents/skills/hardware-standards/SKILL.md` and use the exact verified dimensions listed there instead of guessing defaults.
+Before creating or editing holes, pockets, heatset inserts, fasteners, bearings, or servo mounts in Fusion 360, read `.agents/skills/hardware-standards/SKILL.md` and `hardware.md` and use the exact verified dimensions listed in `hardware.md` instead of guessing defaults.
 
 ## Design Conventions
 
