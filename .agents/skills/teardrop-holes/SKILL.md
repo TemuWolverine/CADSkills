@@ -25,7 +25,7 @@ When a hole or heatset insert pocket is oriented **horizontally (parallel to the
 
 ## Geometry Rules
 
-1. **Base circle:** Keep the full circular diameter from `hardware.md` (e.g. clearance hole or `insert_od - 0.5 mm`) on the lower portion and sides.
+1. **Base circle:** Keep the full circular diameter from `hardware.md` (e.g. clearance hole or insert pocket diameter: `OD − 0.5 mm` for ≤ M3, `OD − 0.75 mm` for > M3) on the lower portion and sides.
 2. **Tangent roof:** Draw two straight lines tangent to the upper sides of the circle at **`45°` from vertical** (i.e. `45°` overhang relative to the print bed), angled upward toward the **+Z (top)** direction of the planned print orientation.
 3. **Apex:**
    - **Standard teardrop:** Extend the tangent lines until they meet at a pointed apex.
